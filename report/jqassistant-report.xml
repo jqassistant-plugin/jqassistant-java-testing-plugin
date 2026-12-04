@@ -3,12 +3,12 @@
   <context>
     <build>
       <name>jQAssistant Java Testing Plugin</name>
-      <timestamp>2026-11-27T06:48:02.877Z</timestamp>
+      <timestamp>2026-12-04T07:08:50.396Z</timestamp>
       <properties></properties>
     </build>
   </context>
-  <group id="jqassistant-plugin:Default" date="2026-11-27T06:48:21">
-    <group id="jqassistant-plugin-maven:Default" date="2026-11-27T06:48:21">
+  <group id="jqassistant-plugin:Default" date="2026-12-04T07:09:07">
+    <group id="jqassistant-plugin-maven:Default" date="2026-12-04T07:09:07">
       <constraint id="jqassistant-plugin-maven:GroupId">
         <description>The groupId for jQAssistant plugin Maven projects must follow the pattern 'org.jqassistant.plugin.&lt;project&gt;'.</description>
         <verificationResult>
@@ -17,7 +17,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>112</duration>
+        <duration>107</duration>
       </constraint>
       <concept id="jqassistant-plugin-maven:ParentProject" abstract="false">
         <description>Labels all Maven projects which declare "org.jqassistant.plugin:parent" as parent module with "Parent".</description>
@@ -41,7 +41,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>127</duration>
+        <duration>108</duration>
       </concept>
       <constraint id="jqassistant-plugin-maven:MavenModulesMustUseParentGroupId">
         <description>All Maven projects must define the same groupId as the parent of the plugin project.</description>
@@ -51,7 +51,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>84</duration>
+        <duration>67</duration>
         <required-concept id="jqassistant-plugin-maven:ParentProject">
           <status>success</status>
         </required-concept>
@@ -64,7 +64,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>90</duration>
+        <duration>73</duration>
         <required-concept id="jqassistant-plugin-maven:ParentProject">
           <status>success</status>
         </required-concept>
@@ -77,7 +77,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>99</duration>
+        <duration>82</duration>
         <required-concept id="jqassistant-plugin-maven:ParentProject">
           <status>success</status>
         </required-concept>
@@ -90,14 +90,14 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>223</duration>
+        <duration>157</duration>
         <required-concept id="jqassistant-plugin-maven:ParentProject">
           <status>success</status>
         </required-concept>
       </constraint>
-      <duration>1052</duration>
+      <duration>784</duration>
     </group>
-    <group id="jqassistant-plugin-test:Default" date="2026-11-27T06:48:22">
+    <group id="jqassistant-plugin-test:Default" date="2026-12-04T07:09:08">
       <concept id="junit5:ParameterizedTestMethod" abstract="false">
         <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.ParameterizedTest") and
 labels them with "Test", "Parameterized", and "Junit5".</description>
@@ -107,7 +107,7 @@ labels them with "Test", "Parameterized", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>72</duration>
+        <duration>55</duration>
       </concept>
       <concept id="junit5:TestMethod" abstract="false">
         <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.Test") and
@@ -117,6 +117,15 @@ labels them with "Test" and "Junit5".</description>
             <column>Test</column>
           </columns>
           <rows count="14">
+            <row key="4908dfd7829f8e23af0b95059482ab06a2ee7af95e31044e237c8efdb506975a">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/java_testing/concept/CamundaIT.java" startLine="28" endLine="46">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void camundaAssertMethodTest()</value>
+              </column>
+            </row>
             <row key="ab0e2aa4790f362353cc562093a7dda9c80d149e58763febaba5b26bb36aa08d">
               <column name="Test">
                 <element language="Java">Method</element>
@@ -129,19 +138,10 @@ labels them with "Test" and "Junit5".</description>
             <row key="0d23966b2f7758990570d06170a30220ad2457e6cc22f9caf047872b698a8f4d">
               <column name="Test">
                 <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/java_testing/concept/MockitoIT.java" startLine="60" endLine="80">
+                <source fileName="/org/jqassistant/plugin/java_testing/concept/MockitoIT.java" startLine="70" endLine="90">
                   <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>void bddMockitoThenShouldMethod()</value>
-              </column>
-            </row>
-            <row key="730f7c3a2d7f4b9677813e9dd3f95ff13bcd4b1f1d2b4c9634151a5d9bbad949">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/java_testing/concept/WildflyAssertIT.java" startLine="48" endLine="66">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void providedConceptAssertMethod()</value>
               </column>
             </row>
             <row key="9beba535ea6c13621f30a883a841c5f854b5d37e73e8479b62b38dca1af63a20">
@@ -156,7 +156,7 @@ labels them with "Test" and "Junit5".</description>
             <row key="730f7c3a2d7f4b9677813e9dd3f95ff13bcd4b1f1d2b4c9634151a5d9bbad949">
               <column name="Test">
                 <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/java_testing/concept/SpringReactiveWebTestClientIT.java" startLine="49" endLine="67">
+                <source fileName="/org/jqassistant/plugin/java_testing/concept/MockitoIT.java" startLine="94" endLine="114">
                   <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>void providedConceptAssertMethod()</value>
@@ -165,61 +165,7 @@ labels them with "Test" and "Junit5".</description>
             <row key="730f7c3a2d7f4b9677813e9dd3f95ff13bcd4b1f1d2b4c9634151a5d9bbad949">
               <column name="Test">
                 <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/java_testing/concept/CamundaIT.java" startLine="50" endLine="68">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void providedConceptAssertMethod()</value>
-              </column>
-            </row>
-            <row key="4908dfd7829f8e23af0b95059482ab06a2ee7af95e31044e237c8efdb506975a">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/java_testing/concept/CamundaIT.java" startLine="28" endLine="46">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void camundaAssertMethodTest()</value>
-              </column>
-            </row>
-            <row key="70378972852ea26cfa4e5ef390937ba0582c27c8f37ac8a3a679723ac5e51caf">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/java_testing/concept/AssertJIT.java" startLine="27" endLine="51">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void assertjAssertMethod()</value>
-              </column>
-            </row>
-            <row key="730f7c3a2d7f4b9677813e9dd3f95ff13bcd4b1f1d2b4c9634151a5d9bbad949">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/java_testing/concept/XmlUnitAssertIT.java" startLine="49" endLine="67">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void providedConceptAssertMethod()</value>
-              </column>
-            </row>
-            <row key="730f7c3a2d7f4b9677813e9dd3f95ff13bcd4b1f1d2b4c9634151a5d9bbad949">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/java_testing/concept/AssertJIT.java" startLine="55" endLine="73">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void providedConceptAssertMethod()</value>
-              </column>
-            </row>
-            <row key="937fc7c98299c300de5e64dbdf285aac3a154b1bcb53dea5670a7a4a18811bc7">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/java_testing/concept/MockitoIT.java" startLine="29" endLine="56">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void mockitoVerifyMethod()</value>
-              </column>
-            </row>
-            <row key="730f7c3a2d7f4b9677813e9dd3f95ff13bcd4b1f1d2b4c9634151a5d9bbad949">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/java_testing/concept/MockitoIT.java" startLine="84" endLine="104">
+                <source fileName="/org/jqassistant/plugin/java_testing/concept/WildflyAssertIT.java" startLine="48" endLine="66">
                   <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>void providedConceptAssertMethod()</value>
@@ -234,6 +180,15 @@ labels them with "Test" and "Junit5".</description>
                 <value>void springReactiveWebTestClientAssertMethod()</value>
               </column>
             </row>
+            <row key="730f7c3a2d7f4b9677813e9dd3f95ff13bcd4b1f1d2b4c9634151a5d9bbad949">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/java_testing/concept/SpringReactiveWebTestClientIT.java" startLine="49" endLine="67">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void providedConceptAssertMethod()</value>
+              </column>
+            </row>
             <row key="f667ca29f0bf7985795fd66779cc0bab0229822c5ed48c9b382abbb596142107">
               <column name="Test">
                 <element language="Java">Method</element>
@@ -241,6 +196,51 @@ labels them with "Test" and "Junit5".</description>
                   <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>void wildflyAssertMethod()</value>
+              </column>
+            </row>
+            <row key="730f7c3a2d7f4b9677813e9dd3f95ff13bcd4b1f1d2b4c9634151a5d9bbad949">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/java_testing/concept/XmlUnitAssertIT.java" startLine="49" endLine="67">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void providedConceptAssertMethod()</value>
+              </column>
+            </row>
+            <row key="70378972852ea26cfa4e5ef390937ba0582c27c8f37ac8a3a679723ac5e51caf">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/java_testing/concept/AssertJIT.java" startLine="27" endLine="51">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void assertjAssertMethod()</value>
+              </column>
+            </row>
+            <row key="730f7c3a2d7f4b9677813e9dd3f95ff13bcd4b1f1d2b4c9634151a5d9bbad949">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/java_testing/concept/AssertJIT.java" startLine="55" endLine="73">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void providedConceptAssertMethod()</value>
+              </column>
+            </row>
+            <row key="937fc7c98299c300de5e64dbdf285aac3a154b1bcb53dea5670a7a4a18811bc7">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/java_testing/concept/MockitoIT.java" startLine="30" endLine="66">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void mockitoVerifyMethod()</value>
+              </column>
+            </row>
+            <row key="730f7c3a2d7f4b9677813e9dd3f95ff13bcd4b1f1d2b4c9634151a5d9bbad949">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/java_testing/concept/CamundaIT.java" startLine="50" endLine="68">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-java-testing-plugin/1.4.0-SNAPSHOT/jqassistant-java-testing-plugin-1.4.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-java-testing-plugin" type="test-jar" version="1.4.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void providedConceptAssertMethod()</value>
               </column>
             </row>
           </rows>
@@ -251,7 +251,7 @@ labels them with "Test" and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>93</duration>
+        <duration>73</duration>
       </concept>
       <concept id="junit5:TestTemplateMethod" abstract="false">
         <description>Labels all methods annotated by "@org.junit.jupiter.api.TestTemplate"
@@ -262,7 +262,7 @@ with "Junit5", "Test" and "Template".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>119</duration>
+        <duration>72</duration>
       </concept>
       <concept id="junit5:RepeatedTestMethod" abstract="false">
         <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.RepeatedTest") and
@@ -273,7 +273,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>60</duration>
+        <duration>46</duration>
       </concept>
       <concept id="junit5:TestClass" abstract="false">
         <description>Labels all classes containing test methods with "Test" and "Junit5".</description>
@@ -307,7 +307,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
                 <value>void projectReactorAssertMethod()</value>
               </column>
             </row>
-            <row key="6d9ca5a3f7544b0d02f8ebb314d17a8fb2a732c61a38cf5caf50cd787faee773">
+            <row key="01f44a9a31ecba62ba090c670ac045ec610607a073314f7f6b2e945e4bf9eef5">
               <column name="TestClass">
                 <element language="Java">Type</element>
                 <source fileName="/org/jqassistant/plugin/java_testing/concept/SpringReactiveWebTestClientIT.java">
@@ -316,10 +316,10 @@ labels them with "Test", "Repeated", and "Junit5".</description>
                 <value>org.jqassistant.plugin.java_testing.concept.SpringReactiveWebTestClientIT</value>
               </column>
               <column name="TestMethods">
-                <value>void providedConceptAssertMethod(), void springReactiveWebTestClientAssertMethod()</value>
+                <value>void springReactiveWebTestClientAssertMethod(), void providedConceptAssertMethod()</value>
               </column>
             </row>
-            <row key="00b90cdf432e6d6e7a04e7d5ffed0cba63c403d94d34dc4171293df09b18a28b">
+            <row key="58cd01f9e309a140a2ee78f211e6ecc25bf252832cd4e3cb4eb734407a3f5c83">
               <column name="TestClass">
                 <element language="Java">Type</element>
                 <source fileName="/org/jqassistant/plugin/java_testing/concept/XmlUnitAssertIT.java">
@@ -328,10 +328,10 @@ labels them with "Test", "Repeated", and "Junit5".</description>
                 <value>org.jqassistant.plugin.java_testing.concept.XmlUnitAssertIT</value>
               </column>
               <column name="TestMethods">
-                <value>void xmlAssertMethod(), void providedConceptAssertMethod()</value>
+                <value>void providedConceptAssertMethod(), void xmlAssertMethod()</value>
               </column>
             </row>
-            <row key="83c106f3044e7937f79a5cb4c393b9b4cf005f985c84e440d8f51fd3e2f08fb1">
+            <row key="3a0533a4ae6be9b60e8cbbfb621c7e2c5aa72c880fe2048fcc289b0947466c61">
               <column name="TestClass">
                 <element language="Java">Type</element>
                 <source fileName="/org/jqassistant/plugin/java_testing/concept/WildflyAssertIT.java">
@@ -340,10 +340,10 @@ labels them with "Test", "Repeated", and "Junit5".</description>
                 <value>org.jqassistant.plugin.java_testing.concept.WildflyAssertIT</value>
               </column>
               <column name="TestMethods">
-                <value>void wildflyAssertMethod(), void providedConceptAssertMethod()</value>
+                <value>void providedConceptAssertMethod(), void wildflyAssertMethod()</value>
               </column>
             </row>
-            <row key="c657d729163f11ed9fd9d0d59c74c204900147863f421a2a9c24424d519690e9">
+            <row key="77d967b737cd184ed310fd7a6bb9132f67109dff790df7942b8416b3ab9c12d1">
               <column name="TestClass">
                 <element language="Java">Type</element>
                 <source fileName="/org/jqassistant/plugin/java_testing/concept/CamundaIT.java">
@@ -352,10 +352,10 @@ labels them with "Test", "Repeated", and "Junit5".</description>
                 <value>org.jqassistant.plugin.java_testing.concept.CamundaIT</value>
               </column>
               <column name="TestMethods">
-                <value>void camundaAssertMethodTest(), void providedConceptAssertMethod()</value>
+                <value>void providedConceptAssertMethod(), void camundaAssertMethodTest()</value>
               </column>
             </row>
-            <row key="8d2766b68952edb54e72231e500fe7cc7d111ee389e7e4085aa490a3569eb369">
+            <row key="2b119180a07672db383af702d50e4d840556242ddb41d34651cd9ab030cfb31d">
               <column name="TestClass">
                 <element language="Java">Type</element>
                 <source fileName="/org/jqassistant/plugin/java_testing/concept/MockitoIT.java">
@@ -364,7 +364,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
                 <value>org.jqassistant.plugin.java_testing.concept.MockitoIT</value>
               </column>
               <column name="TestMethods">
-                <value>void mockitoVerifyMethod(), void bddMockitoThenShouldMethod(), void providedConceptAssertMethod()</value>
+                <value>void providedConceptAssertMethod(), void bddMockitoThenShouldMethod(), void mockitoVerifyMethod()</value>
               </column>
             </row>
           </rows>
@@ -375,7 +375,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>101</duration>
+        <duration>118</duration>
         <required-concept id="junit5:ParameterizedTestMethod">
           <status>success</status>
         </required-concept>
@@ -397,7 +397,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>148</duration>
+        <duration>106</duration>
         <required-concept id="junit5:TestClass">
           <status>success</status>
         </required-concept>
@@ -410,14 +410,14 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>30</duration>
+        <duration>27</duration>
         <required-concept id="jqassistant-plugin-test:IT">
           <status>success</status>
         </required-concept>
       </constraint>
-      <duration>679</duration>
+      <duration>596</duration>
     </group>
-    <group id="jqassistant-plugin-plugin:Default" date="2026-11-27T06:48:23">
+    <group id="jqassistant-plugin-plugin:Default" date="2026-12-04T07:09:09">
       <concept id="neo4j:Procedure" abstract="false">
         <description>Labels all types annotated with "@org.neo4j.procedure.Procedure" with `Neo4j` and `Procedure`.</description>
         <verificationResult>
@@ -426,7 +426,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>60</duration>
+        <duration>44</duration>
       </concept>
       <concept id="jqassistant-plugin-plugin:PluginDescriptor" abstract="false">
         <description>Labels jQAssistant plugin descriptor files with `jQAssistant` and `PluginDescriptor`.</description>
@@ -458,7 +458,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>56</duration>
+        <duration>54</duration>
       </concept>
       <concept id="jqassistant-plugin-plugin:PluginRegistersProcedure" abstract="false">
         <description>Creates a `REGISTERS` relation between all procedure class elements of the jQAssistant plugin
@@ -469,7 +469,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>155</duration>
+        <duration>133</duration>
         <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
           <status>success</status>
         </required-concept>
@@ -482,7 +482,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>46</duration>
+        <duration>38</duration>
         <required-concept id="neo4j:Procedure">
           <status>success</status>
         </required-concept>
@@ -499,7 +499,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>49</duration>
+        <duration>37</duration>
       </concept>
       <concept id="jqassistant-plugin-plugin:PluginRegistersUserFunction" abstract="false">
         <description>Creates a `REGISTERS` relation between all function class elements of the jQAssistant plugin
@@ -510,7 +510,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>167</duration>
+        <duration>124</duration>
         <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
           <status>success</status>
         </required-concept>
@@ -523,7 +523,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>48</duration>
+        <duration>35</duration>
         <required-concept id="neo4j:UserFunction">
           <status>success</status>
         </required-concept>
@@ -539,14 +539,14 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="3">minor</severity>
-        <duration>142</duration>
+        <duration>105</duration>
         <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
           <status>success</status>
         </required-concept>
       </constraint>
-      <duration>783</duration>
+      <duration>680</duration>
     </group>
-    <group id="jqassistant-plugin-package:Default" date="2026-11-27T06:48:23">
+    <group id="jqassistant-plugin-package:Default" date="2026-12-04T07:09:09">
       <concept id="java:GeneratedLombokType" abstract="false">
         <description>Labels types generated by Lombok as 'Generated' (requires 'lombok.addLombokGeneratedAnnotation=true' in 'lombok.config').</description>
         <result>
@@ -567,7 +567,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>warning</status>
         <severity level="3">minor</severity>
-        <duration>53</duration>
+        <duration>50</duration>
       </concept>
       <concept id="java:GeneratedType" abstract="false">
         <description>Reports the count of types labeled with `Generated`, grouped by containing artifact.</description>
@@ -577,7 +577,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="3">minor</severity>
-        <duration>0</duration>
+        <duration>1</duration>
         <providing-concept id="java:GeneratedLombokType">
           <status>failure</status>
         </providing-concept>
@@ -590,13 +590,13 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>103</duration>
+        <duration>96</duration>
         <required-concept id="java:GeneratedType">
           <status>success</status>
         </required-concept>
       </constraint>
-      <duration>177</duration>
+      <duration>170</duration>
     </group>
-    <duration>179</duration>
+    <duration>171</duration>
   </group>
 </jqassistant-report>
