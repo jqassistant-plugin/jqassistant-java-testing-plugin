@@ -11,6 +11,7 @@ import org.wildfly.common.Assert;
 import org.xmlunit.assertj.XmlAssert;
 import reactor.test.StepVerifier;
 
+import static org.assertj.core.api.AssertionsForClassTypes.assertThatNoException;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.*;
 
@@ -24,6 +25,10 @@ public class AssertExample {
     }
 
     void assertjFailExampleMethod() { Assertions.fail("fail"); }
+
+    void assertjAssertThatNoExceptionExampleMethod() {
+        assertThatNoException().isThrownBy(() -> {});
+    }
 
     void xmlAssertExampleMethod() {
         XmlAssert.assertThat("<nop/>").and("<nop />").normalizeWhitespace().areSimilar();
