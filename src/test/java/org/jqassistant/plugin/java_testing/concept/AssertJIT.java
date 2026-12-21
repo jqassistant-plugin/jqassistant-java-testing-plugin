@@ -12,6 +12,8 @@ import com.buschmais.jqassistant.plugin.java.api.model.TypeDescriptor;
 import com.buschmais.jqassistant.plugin.java.test.AbstractJavaPluginIT;
 
 import org.assertj.core.api.Assertions;
+import org.assertj.core.api.AssertionsForClassTypes;
+import org.assertj.core.api.ThrowableAssert;
 import org.junit.jupiter.api.Test;
 
 import static com.buschmais.jqassistant.core.report.api.model.Result.Status.SUCCESS;
@@ -31,7 +33,7 @@ class AssertJIT extends AbstractJavaPluginIT {
 
         store.beginTransaction();
 
-        assertThat(conceptResult.getRows().size()).isEqualTo(2);
+        assertThat(conceptResult.getRows().size()).isEqualTo(3);
         assertThat(conceptResult.getRows()
                 .get(0)
                 .getColumns()
@@ -44,7 +46,12 @@ class AssertJIT extends AbstractJavaPluginIT {
                 .get("assertMethod")
                 .getValue()).asInstanceOf(type(MethodDescriptor.class))
                 .is(methodDescriptor(Assertions.class, "assertThat", boolean.class));
-
+        assertThat(conceptResult.getRows()
+                .get(2)
+                .getColumns()
+                .get("assertMethod")
+                .getValue()).asInstanceOf(type(MethodDescriptor.class))
+                .is(methodDescriptor(AssertionsForClassTypes.class, "assertThatNoException"));
         verifyResultGraph();
 
         store.commitTransaction();
@@ -78,14 +85,20 @@ class AssertJIT extends AbstractJavaPluginIT {
                 "MATCH (testMethod:Method)-[:INVOKES]->(assertMethod:Method) "
                         + "WHERE assertMethod:AssertJ:Assert "
                         + "RETURN testMethod, assertMethod");
+
         assertThat(methodQueryResult.<MethodDescriptor>getColumn("testMethod"))
                 .haveExactly(1, methodDescriptor(AssertExample.class, "assertjAssertExampleMethod"));
         assertThat(methodQueryResult.<MethodDescriptor>getColumn("testMethod"))
                 .haveExactly(1, methodDescriptor(AssertExample.class, "assertjFailExampleMethod"));
+        assertThat(methodQueryResult.<MethodDescriptor>getColumn("testMethod"))
+                .haveExactly(1, methodDescriptor(AssertExample.class, "assertjAssertThatNoExceptionExampleMethod"));
+
         assertThat(methodQueryResult.<MethodDescriptor>getColumn("assertMethod"))
                 .haveExactly(1, methodDescriptor(Assertions.class, "assertThat", boolean.class));
         assertThat(methodQueryResult.<MethodDescriptor>getColumn("assertMethod"))
                 .haveExactly(1, methodDescriptor(Assertions.class, "fail", String.class));
+        assertThat(methodQueryResult.<MethodDescriptor>getColumn("assertMethod"))
+                .haveExactly(1, methodDescriptor(AssertionsForClassTypes.class, "assertThatNoException"));
     }
 
 }
